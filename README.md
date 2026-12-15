@@ -1,7 +1,7 @@
 ## Juan Miranda
 
 I build network and web software from Tijuana, Mexico: secure remote access for
-camera systems, automation services, and production websites.
+camera systems, desktop tools, and production websites.
 
 ### What I am working on
 
@@ -12,9 +12,6 @@ camera systems, automation services, and production websites.
 - **[EdgeHop](https://github.com/Jmira323/edgehop)**: share one mouse and
   keyboard between two Windows PCs, with clipboard sync, file transfer and
   Wake-on-LAN. Rust, encrypted with the Noise protocol.
-- **[autopost](https://github.com/Jmira323/autopost)**: a multi-tenant service
-  that writes, publishes and distributes a daily blog post per client.
-  TypeScript, Hono, Drizzle and Postgres.
 
 ### What I work with
 
